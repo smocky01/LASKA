@@ -163,7 +163,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                         ),
                         MenuCard(
-                          title: 'Kasus &\nPBL',
+                          title: 'Kasus &\nDiscovery Learning',
                           icon: Icons.school,
                           color: const Color(0xFF795548),
                           imageAsset: 'assets/images/Kasus dan PBL.jpg',
