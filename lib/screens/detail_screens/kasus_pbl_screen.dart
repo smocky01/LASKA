@@ -7,7 +7,7 @@ class KasusPblScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Kasus & PBL'),
+        title: const Text('Kasus & Discovery Learning'),
         centerTitle: true,
       ),
       body: SingleChildScrollView(
@@ -73,7 +73,7 @@ class KasusPblScreen extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            'LKPD PROBLEM BASED\nLEARNING',
+            'LKPD DISCOVERY LEARNING',
             style: Theme.of(context).textTheme.titleLarge?.copyWith(
                   fontWeight: FontWeight.bold,
                 ),
